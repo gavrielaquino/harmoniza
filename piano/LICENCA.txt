@@ -1,0 +1,6 @@
+Salamander Grand Piano, de Alexander Holm (piano Yamaha C5).
+Fonte: https://sfzinstruments.github.io/pianos/salamander
+Licença: Creative Commons Atribuição 3.0 (CC BY 3.0) - https://creativecommons.org/licenses/by/3.0/
+Alterações: 13 notas selecionadas do conjunto original e convertidas em MP3.
+
+Os timbres Cordas e Coral não usam gravações: são sintetizados no próprio navegador.
